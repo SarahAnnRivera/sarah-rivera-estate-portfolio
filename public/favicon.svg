@@ -1,0 +1,15 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 64">
+  <rect width="160" height="64" rx="10" fill="#14233a"/>
+
+  <text x="12" y="43"
+        font-family="Georgia, serif"
+        font-size="36"
+        fill="#b8c0c8">✧</text>
+
+  <text x="56" y="40"
+        font-family="Georgia, serif"
+        font-size="24"
+        letter-spacing="2"
+        fill="#f4f0e8">[SRB]</text>
+</svg>
